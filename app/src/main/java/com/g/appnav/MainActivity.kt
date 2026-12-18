@@ -110,7 +110,7 @@ fun SecondPage(nav: NavController, title: String) {
                 Button(
                     onClick = { nav.navigate(First) }, modifier = Modifier
                         .height(60.dp)
-                        .width(350.dp)
+                        .width(351.dp)
                 ) {
                     Text("Turn to first page", fontSize = 20.sp)
                 }
